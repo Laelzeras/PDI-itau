@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Google Cloud Digital Leader">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#g)"/>
+  <rect x="44" y="44" width="92" height="92" rx="18" fill="#a7f3d0"/>
+  <text x="90" y="100" text-anchor="middle" font-size="30" font-family="Arial, sans-serif" font-weight="700" fill="#065f46">GCP</text>
+  <text x="64" y="175" font-size="26" font-family="Arial, sans-serif" font-weight="700" fill="#ffffff">Cloud Digital Leader</text>
+  <text x="64" y="215" font-size="18" font-family="Arial, sans-serif" fill="#d1fae5">Estratégia cloud e visão de produto em escala</text>
+</svg>

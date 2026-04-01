@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" role="img" aria-label="AWS Certified Cloud Practitioner Foundational">
+  <defs>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3d4857" />
+      <stop offset="100%" stop-color="#1f2a3f" />
+    </linearGradient>
+  </defs>
+
+  <rect width="500" height="500" fill="#e5e7eb" />
+
+  <polygon points="250,60 373,132 373,275 250,346 127,275 127,132" fill="#d1d5db" />
+  <polygon points="250,68 367,136 367,271 250,339 133,271 133,136" fill="url(#badge)" />
+
+  <text x="250" y="170" text-anchor="middle" font-size="50" font-family="Arial, sans-serif" fill="#ffffff" font-weight="700">aws</text>
+  <text x="250" y="205" text-anchor="middle" font-size="34" font-family="Arial, sans-serif" fill="#ffffff">certified</text>
+
+  <line x1="175" y1="230" x2="325" y2="230" stroke="#d1d5db" stroke-width="2" />
+
+  <text x="250" y="270" text-anchor="middle" font-size="56" font-family="Arial, sans-serif" fill="#ffffff" font-weight="700">Cloud</text>
+  <text x="250" y="320" text-anchor="middle" font-size="56" font-family="Arial, sans-serif" fill="#ffffff" font-weight="700">Practitioner</text>
+
+  <text x="250" y="365" text-anchor="middle" font-size="36" letter-spacing="6" font-family="Arial, sans-serif" fill="#e5e7eb" font-weight="700">FOUNDATIONAL</text>
+
+  <rect x="275" y="140" width="24" height="24" rx="4" fill="#f59e0b" />
+  <path d="M281 151l5 5 9-11" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
