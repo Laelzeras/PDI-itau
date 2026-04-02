@@ -38,6 +38,8 @@ export default function ContribuicoesPage() {
         issuer: "SCRUMstudy",
         year: "2026",
         image: "/certifications/scrum-fundamentals-certified.png",
+        verifyUrl:
+          "https://www.scrumstudy.com/certification/verify?type=SFC&number=1155519",
       },
       {
         title: "AWS Certified Cloud Practitioner",
@@ -180,20 +182,14 @@ export default function ContribuicoesPage() {
                       <p className="text-xs font-semibold text-green-600 dark:text-green-400 mb-0.5">
                         Conquistada
                       </p>
-                      {"verifyUrl" in cert ? (
-                        <a
-                          href={cert.verifyUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-base md:text-lg font-bold text-zinc-900 dark:text-white hover:text-orange-600 dark:hover:text-orange-400 transition-colors"
-                        >
-                          {cert.title}
-                        </a>
-                      ) : (
-                        <h3 className="text-base md:text-lg font-bold text-zinc-900 dark:text-white">
-                          {cert.title}
-                        </h3>
-                      )}
+                      <a
+                        href={cert.verifyUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-base md:text-lg font-bold text-zinc-900 dark:text-white hover:text-orange-600 dark:hover:text-orange-400 transition-colors"
+                      >
+                        {cert.title}
+                      </a>
                       <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-tight">
                         {cert.issuer}
                       </p>
