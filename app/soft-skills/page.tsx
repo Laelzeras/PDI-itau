@@ -5,12 +5,12 @@ export default function SoftSkillsPage() {
   const developmentItems = [
     {
       title: "Alinhamentos técnicos",
-      description: "Troca de conhecimento sobre backend e observabilidade com a squad para alinhar entregas, dependências e ganhar autonomia.",
+      description: "Troca de conhecimento com a squad para alinhar entregas, dependências, tirar dúvidas e ganhar autonomia.",
       icon: "🤝",
     },
     {
       title: "Observabilidade na prática",
-      description: "Uso de logs, métricas e alertas para apoiar a análise de incidentes e war room.",
+      description: "Desenvolver capacidade analítica de interpretar logs, métricas e alertas para apoiar o time.",
       icon: "📈",
     },
     {
@@ -21,7 +21,7 @@ export default function SoftSkillsPage() {
     {
       title: "Protagonismo e autonomia",
       description:
-        "Resolver problemas no backend com mais independência, buscando alternativas antes de escalar.",
+        "Resolver problemas com mais independência, pegando tarefas, ir fazendo sozinha e, se surgir dúvida, buscar apoio da squad.",
       icon: "🚀",
     },
     {
@@ -33,13 +33,13 @@ export default function SoftSkillsPage() {
     {
       title: "Pensamento sistêmico",
       description:
-        "Entender o impacto do backend na arquitetura, nas integrações, na observabilidade e no custo da solução.",
+        "Entender o impacto do que construímos no backend na arquitetura, nas integrações, na observabilidade e no custo da solução.",
       icon: "🧠",
     },
     {
       title: "Colaboração e mentoria",
       description:
-        "Ser mentorada por profissionais mais seniores e compartilhar aprendizados com o time para fortalecer a evolução.",
+        "Aprender o máximo possível com o Matheus e cada membro da squad, compartilhar aprendizados com o time para fortalecer a evolução e pedir feedbacks de melhorias.",
       icon: "🧩",
     },
     {

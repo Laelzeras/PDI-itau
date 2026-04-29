@@ -14,16 +14,29 @@ export default function RoadmapPage() {
     {
       fase: "Fase 2 - Aplicação Prática",
       periodo: "Jan - Mar/2026",
-      hardSkills: ["Java", "AWS", "Engenharia de Dados e Analytics", "Criação de agentes de inteligência artificial (StackSpot AI, Copilot)"],
-      softSkills: ["Inteligência emocional em cenários de pressão", "Tomada de decisão com contexto de negócio", "Gestão de prioridades e tempo", "Capacidade de dar e receber feedback"],
+      hardSkills: ["Python", "AWS", "Engenharia de Dados e Analytics", "Criação de agentes de inteligência artificial (StackSpot AI, Copilot)"],
+      softSkills: ["Inteligência emocional", "Tomada de decisão com contexto de negócio", "Gestão de prioridades e tempo", "Capacidade de dar e receber feedback"],
       certificacoes: ["AWS Certified Cloud Practitioner"],
     },
     {
       fase: "Fase 3 - Nova Jornada de evolução",
       periodo: "Abr - Jun/2026",
-      hardSkills: ["Arquitetura distribuída", "Mensageria", "Segurança", "Performance"],
-      softSkills: ["Resolução de problemas com pensamento crítico", "Adaptabilidade e aprendizado contínuo", "Ownership (senso de dono e responsabilidade)"],
-      certificacoes: ["AWS Certified Developer - Associate"],
+      hardSkills: [
+        "Pipelines de CI/CD",
+        "Clean Code e refatoração sistemática",
+        "SOLID",
+        "Domain-Driven Design (DDD)",
+      ],
+      softSkills: [
+        "Resolução de problemas com pensamento crítico",
+        "Adaptabilidade e aprendizado contínuo",
+        "Ownership (senso de dono e responsabilidade)",
+        "Sempre perguntar e tirar dúvidas",
+      ],
+      certificacoes: [
+        "Participar de eventos de tecnologia",
+        "Colocar em prática tudo que aprender",
+      ],
     },
     {
       fase: "Fase 4 - Evolução para o Próximo Ciclo",
@@ -40,8 +53,9 @@ export default function RoadmapPage() {
       items: [
         {
           icon: "🤝",
-          title: "Alinhamentos técnicos (MFE)",
-          description: "Eduarda (senior frontend) e Vinicius Souza (pleno) no Itaú.",
+          title: "Alinhamentos técnicos",
+          description:
+            "Troca de conhecimento com a squad para alinhar entregas, dependências, tirar dúvidas e ganhar autonomia.",
         },
         {
           icon: "⚛️",
@@ -59,10 +73,16 @@ export default function RoadmapPage() {
       title: "Em desenvolvimento",
       items: [
         {
+          icon: "📈",
+          title: "Observabilidade na prática",
+          description:
+            "Desenvolver capacidade analítica de interpretar logs, métricas e alertas para apoiar o time.",
+        },
+        {
           icon: "🚀",
           title: "Protagonismo e Autonomia",
           description:
-            "Evoluir na resolução de problemas complexos, buscando soluções antes de escalar, mas sabendo o momento exato de pedir ajuda.",
+            "Resolver problemas com mais independência, pegando tarefas, ir fazendo sozinha e se surgir dúvida buscar apoio da squad.",
         },
         {
           icon: "🗣️",
@@ -74,13 +94,13 @@ export default function RoadmapPage() {
           icon: "🧠",
           title: "Pensamento Sistêmico",
           description:
-            "Visão do todo: impacto do frontend na arquitetura de plataforma e custos de infraestrutura.",
+            "Entender o impacto do que construímos no backend na arquitetura, nas integrações, na observabilidade e no custo da solução.",
         },
         {
           icon: "🧩",
-          title: "Colaboração e Mentoria Inversa",
+          title: "Colaboração e mentoria",
           description:
-            "Compartilhar aprendizados de novas tecnologias com o time para fortalecer a cultura de aprendizado.",
+            "Aprender o máximo possível com o Matheus e cada membro da squad, compartilhar aprendizados com o time para fortalecer a evolução e pedir feedbacks de melhorias.",
         },
         {
           icon: "🏛️",
@@ -152,7 +172,7 @@ export default function RoadmapPage() {
     },
     {
       title: "Observabilidade e Operação",
-      technologies: ["Observabilidade", "Datadog", "Datadog APM", "ServiceNow", "OpenTelemetry", "CloudWatch"],
+      technologies: ["Observabilidade", "Datadog", "ServiceNow", "OpenTelemetry", "CloudWatch"],
     },
     {
       title: "Fundamentos e Gestão",
@@ -210,28 +230,26 @@ export default function RoadmapPage() {
     },
   ] as const;
 
-  const studiedTechCount = studiedTechBlocks.reduce(
-    (total, block) => total + block.technologies.length,
-    0,
-  );
-
   const greenTechs = new Set([
     "Java",
     "Programação Orientada a Objetos",
     "Spring Boot",
     "Spring Cloud",
+    "Spring Data JPA",
+    "Spring Security",
+    "Spring Actuator",
+    "Spring Cache",
     "Microsserviços",
     "Python",
     "Swagger/OpenAPI",
     "Spring Web",
     "Spring Validation",
     "Lombok",
-    "DDD",
-    "SOLID",
     "PostgreSQL",
     "MongoDB",
     "DynamoDB",
     "Banco de Dados NoSQL",
+    "AWS Lambda",
     "AWS (ECS/EKS, S3, IAM)",
     "API Gateway",
     "CI/CD",
@@ -243,12 +261,17 @@ export default function RoadmapPage() {
     "Lógica de Programação",
     "Scrum",
     "OKR",
+    "Kanban",
+    "Comunicação Técnica",
     "Insomnia",
     "Postman",
+    "CloudFormation",
+    "GitHub Actions",
     "SAST",
     "Análise de dependências (SCA)",
     "Cobertura de Testes",
     "Code Review",
+    "Secrets Management",
     "ETL",
     "Visão Computacional",
     "NLP",
@@ -267,6 +290,7 @@ export default function RoadmapPage() {
     "Hugging Face",
     "RAG",
     "Snowflake",
+    "Model Training & Validation",
     "Data Visualization",
   ]);
 
@@ -333,7 +357,7 @@ export default function RoadmapPage() {
                       </div>
                       <div>
                         <p className="font-semibold text-zinc-800 dark:text-zinc-100">
-                          Certificações-alvo
+                          Objetivo | Certificação alvo
                         </p>
                         <p className="text-zinc-600 dark:text-zinc-400">
                           {item.certificacoes.join(" • ")}
@@ -350,9 +374,6 @@ export default function RoadmapPage() {
                 <h2 className="text-xl md:text-2xl font-bold text-zinc-900 dark:text-white">
                   Tecnologias 
                 </h2>
-                <span className="text-xs md:text-sm text-zinc-600 dark:text-zinc-400">
-                  {studiedTechCount} tecnologias
-                </span>
               </div>
 
               <div className="mb-5 space-y-1 text-[11px] leading-tight text-zinc-600 dark:text-zinc-400">

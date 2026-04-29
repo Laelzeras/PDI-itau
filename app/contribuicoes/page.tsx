@@ -4,28 +4,31 @@ import { Navbar } from "@/components/ui/navbar"
 
 export default function ContribuicoesPage() {
   const backlogMetas = [
-    "Aprender a integrar pipelines de CI/CD entre ambientes (dev, homologação e produção)",
-    "Estudar arquitetura hexagonal",
-    "Contribuir com a comunidade de seguros",
+    "Aprofundar conhecimentos em arquitetura hexagonal, de sistemas e projetos",
     "Aprender na prática observabilidade, alertas e análise de incidentes com Datadog",
-    "Aprimorar práticas de testes automatizados e cobertura de código",
+    "Aprofundar conhecimentos em Design Patterns fundamentais e aplicáveis e colocar em prática",
+    
+    "Estudar e passar na prova da AWS Certified Developer - Associate",
     "..."
   ]
 
   const metasEmAndamento = [
-    "Participar de comunidades de tecnologia do Itaú",
-    "Estudando para a AWS Certified Developer - Associate",
-    "Após o primeiro 1:1 atualizar backlog metas e metas em andamento",
+    "Aprender a integrar pipelines de CI/CD entre ambientes (dev, homologação e produção)",
+    "Contribuir com a squad Gestão de Acionamentos",
+    "Aprimorar práticas de testes automatizados e cobertura de código (TAAC, iuquali, Sonar)",
+     "Praticar Clean Code e refatoração sistemática",
+    
+    "Estudar princípios SOLID e aplicar em código",
+    "Estudar e aplicar Domain-Driven Design (DDD)",
     "..."
   ]
 
   const metasAlcancadas = [
-
-    "Automatizou códigos dos sistemas de war room",
+    "Participar de comunidades de tecnologia do Itaú (she rises, mulheres em backend, estudos certificações)",
     "Criou a arquitetura do agente de inteligência artificial de análise de incidentes",
     "Reestruturou códigos da squad com DevSecOps e seguindo boas práticas",
     "Atuou com ETL e tratamento de dados",
-    "Desenvolveu serviços em AWS",
+    "Desenvolveu serviços em AWS utilizando terraform",
     "Concluiu os cursos preparatórios para a comunidade de seguros",
     "Tirou a certificação AWS Certified Cloud Practitioner",
      "Tirou a certificação AWS Scrum Fundamentals Certified",
@@ -71,6 +74,25 @@ export default function ContribuicoesPage() {
       },
     ],
   }
+
+  const badgesItau = [
+    {
+      title: "Practitioner - D&A Foundation",
+      subtitle: "Practitioner - D&A Foundation",
+      issuer: "Itaú Unibanco",
+      issued: "Emitida 14 de out. de 2025",
+      image: "/certifications/image (1).png",
+      verifyUrl: "https://www.credly.com/badges/6e74a17a-5d27-4137-bbcc-f2a585a4a4dd/public_url",
+    },
+    {
+      title: "Practitioner - Generative AI",
+      subtitle: "Practitioner - Generative AI",
+      issuer: "Itaú Unibanco",
+      issued: "Emitida 20 de jan. de 2026",
+      image: "/certifications/image.png",
+      verifyUrl: "https://www.credly.com/badges/f9aa0abe-daac-4e4f-99cf-b29a9d45f353/public_url",
+    },
+  ]
 
   return (
     <div className="relative min-h-screen bg-zinc-50 dark:bg-black overflow-hidden">
@@ -157,7 +179,7 @@ export default function ContribuicoesPage() {
 
             <div>
               <h2 className="text-xl md:text-2xl font-bold text-zinc-900 dark:text-white mb-3">
-                Conquistadas
+                Certificações
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 justify-items-center max-w-6xl mx-auto">
                 {certificationCards.obtidas.map((cert) => (
@@ -180,7 +202,7 @@ export default function ContribuicoesPage() {
                     </div>
                     <div className="p-3 md:p-4">
                       <p className="text-xs font-semibold text-green-600 dark:text-green-400 mb-0.5">
-                        Conquistada
+                        Certificação
                       </p>
                       <a
                         href={cert.verifyUrl}
@@ -196,6 +218,49 @@ export default function ContribuicoesPage() {
                       <p className="text-xs text-zinc-500 dark:text-zinc-500 mt-1.5">
                         {cert.year}
                       </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Badges Itaú */}
+            <div className="mt-6">
+              <h2 className="text-xl md:text-2xl font-bold text-zinc-900 dark:text-white mb-3">
+                Badges Itaú
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 justify-items-center max-w-6xl mx-auto">
+                {badgesItau.map((badge) => (
+                  <div
+                    key={badge.title}
+                    className="w-full max-w-sm bg-white dark:bg-zinc-900 rounded-2xl border border-zinc-200 dark:border-zinc-800 overflow-hidden shadow-lg"
+                  >
+                    <div className="w-full h-44 flex items-center justify-center overflow-hidden">
+                      <Image
+                        src={badge.image}
+                        alt={badge.title}
+                        width={500}
+                        height={500}
+                        className="w-full h-full object-contain object-center"
+                      />
+                    </div>
+                    <div className="p-3 md:p-4">
+                      <p className="text-xs font-semibold text-green-600 dark:text-green-400 mb-0.5">Badge</p>
+                      {badge.verifyUrl ? (
+                        <a
+                          href={badge.verifyUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-base md:text-lg font-bold text-zinc-900 dark:text-white hover:text-orange-600 dark:hover:text-orange-400 transition-colors"
+                        >
+                          {badge.title}
+                        </a>
+                      ) : (
+                        <h3 className="text-base md:text-lg font-bold text-zinc-900 dark:text-white">{badge.title}</h3>
+                      )}
+                      <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-tight">{badge.issuer}</p>
+                      <p className="text-xs text-zinc-500 dark:text-zinc-500 mt-1.5">{badge.issued}</p>
+                      {/* botão 'Verificar' removido - título já linka para verifyUrl */}
                     </div>
                   </div>
                 ))}
