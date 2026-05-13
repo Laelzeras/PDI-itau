@@ -21,6 +21,7 @@ npm install
 npm run dev
 ```
 
+
 ## Scripts
 
 - `npm run dev`: inicia o ambiente de desenvolvimento
