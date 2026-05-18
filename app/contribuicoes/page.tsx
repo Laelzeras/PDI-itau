@@ -4,46 +4,36 @@ import { Navbar } from "@/components/ui/navbar"
 
 export default function ContribuicoesPage() {
   const backlogMetas = [
-    "Aprofundar conhecimentos em arquitetura hexagonal, de sistemas e projetos",
-    "Aprender na prática observabilidade, alertas e análise de incidentes com Datadog",
-    "Aprofundar conhecimentos em Design Patterns fundamentais e aplicáveis e colocar em prática",
-    
-    "Estudar e passar na prova da AWS Certified Developer - Associate",
-    "..."
-  ]
+   
+  "Aprofundar conhecimentos em arquitetura de sistemas e boas práticas backend",
+  "Aprender na prática observabilidade, alertas e análise de incidentes com Datadog",
+  "Fortalecer conhecimentos em APIs REST, integração entre sistemas e microsserviços",
+  "Desenvolver maior domínio em cloud AWS aplicada ao ambiente corporativo",
+  "Evoluir tecnicamente em automação, IA aplicada e produtividade em engenharia",
+]
+  
 
   const metasEmAndamento = [
-    "Aprender a integrar pipelines de CI/CD entre ambientes (dev, homologação e produção)",
-    "Contribuir com a squad Gestão de Acionamentos",
-    "Aprimorar práticas de testes automatizados e cobertura de código (TAAC, iuquali, Sonar)",
-     "Praticar Clean Code e refatoração sistemática",
-    
-    "Estudar princípios SOLID e aplicar em código",
-    "Estudar e aplicar Domain-Driven Design (DDD)",
-    "..."
+    "Aprender a integrar pipelines de CI/CD entre ambientes corporativos",
+  "Contribuir cada vez mais com entregas e melhorias da squad",
+  "Aprimorar conhecimentos em observabilidade e monitoramento de aplicações",
+  "Praticar Clean Code e organização de código",
+  "Fortalecer lógica de backend utilizando Java e Spring Boot",
+  "Aplicar conceitos de APIs, automações e integração entre sistemas",
   ]
 
   const metasAlcancadas = [
-    "Participar de comunidades de tecnologia do Itaú (she rises, mulheres em backend, estudos certificações)",
-    "Criou a arquitetura do agente de inteligência artificial de análise de incidentes",
-    "Reestruturou códigos da squad com DevSecOps e seguindo boas práticas",
-    "Atuou com ETL e tratamento de dados",
-    "Desenvolveu serviços em AWS utilizando terraform",
-    "Concluiu os cursos preparatórios para a comunidade de seguros",
-    "Tirou a certificação AWS Certified Cloud Practitioner",
-     "Tirou a certificação AWS Scrum Fundamentals Certified",
+    "Participou de comunidades de tecnologia do Itaú",
+  "Contribuiu com ideias voltadas à automação e análise de incidentes",
+  "Atuou com tratamento e análise de dados",
+  "Desenvolveu estudos utilizando AWS e Terraform",
+  "Concluiu treinamentos internos voltados à comunidade de seguros",
+  "Desenvolveu maior familiaridade com metodologias ágeis e dinâmica de squad",
+  "Evoluiu na comunicação técnica e colaboração em equipe",
   ]
 
   const certificationCards = {
-    obtidas: [
-      {
-        title: "Scrum Fundamentals Certified",
-        issuer: "SCRUMstudy",
-        year: "2026",
-        image: "/certifications/scrum-fundamentals-certified.png",
-        verifyUrl:
-          "https://www.scrumstudy.com/certification/verify?type=SFC&number=1155519",
-      },
+    planejadas: [
       {
         title: "AWS Certified Cloud Practitioner",
         issuer: "Amazon Web Services",
@@ -51,14 +41,6 @@ export default function ContribuicoesPage() {
         image: "/certifications/aws-cloud-practitioner.png",
         verifyUrl:
           "https://www.credly.com/earner/earned/badge/bee367d6-c106-4300-aa7c-0a35af2517c4",
-      },
-    ],
-    planejadas: [
-      {
-        title: "AWS Certified Developer - Associate",
-        issuer: "Amazon Web Services",
-        year: "2026",
-        image: "/certifications/aws-certified-developer-associate.png",
       },
       {
         title: "AWS Certified AI Practitioner",
@@ -82,15 +64,7 @@ export default function ContribuicoesPage() {
       issuer: "Itaú Unibanco",
       issued: "Emitida 14 de out. de 2025",
       image: "/certifications/image (1).png",
-      verifyUrl: "https://www.credly.com/badges/6e74a17a-5d27-4137-bbcc-f2a585a4a4dd/public_url",
-    },
-    {
-      title: "Practitioner - Generative AI",
-      subtitle: "Practitioner - Generative AI",
-      issuer: "Itaú Unibanco",
-      issued: "Emitida 20 de jan. de 2026",
-      image: "/certifications/image.png",
-      verifyUrl: "https://www.credly.com/badges/f9aa0abe-daac-4e4f-99cf-b29a9d45f353/public_url",
+      verifyUrl: "https://www.credly.com/badges/0c986400-bbdc-4400-b3ee-18c9ccd3c411/linked_in?t=t4l639",
     },
   ]
 
@@ -176,54 +150,6 @@ export default function ContribuicoesPage() {
                 Certificações
               </h1>
             </div>
-
-            <div>
-              <h2 className="text-xl md:text-2xl font-bold text-zinc-900 dark:text-white mb-3">
-                Certificações
-              </h2>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 justify-items-center max-w-6xl mx-auto">
-                {certificationCards.obtidas.map((cert) => (
-                  <div
-                    key={cert.title}
-                    className="w-full max-w-sm min-h-[20rem] bg-white dark:bg-zinc-900 rounded-2xl border border-zinc-200 dark:border-zinc-800 overflow-hidden shadow-lg"
-                  >
-                    <div className="w-full h-44 flex items-center justify-center overflow-hidden">
-                      <Image
-                        src={cert.image}
-                        alt={cert.title}
-                        width={500}
-                        height={500}
-                        className={`w-full h-full object-contain object-center mix-blend-multiply ${
-                          cert.title === "Scrum Fundamentals Certified"
-                            ? "scale-85"
-                            : "scale-125"
-                        }`}
-                      />
-                    </div>
-                    <div className="p-3 md:p-4">
-                      <p className="text-xs font-semibold text-green-600 dark:text-green-400 mb-0.5">
-                        Certificação
-                      </p>
-                      <a
-                        href={cert.verifyUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-base md:text-lg font-bold text-zinc-900 dark:text-white hover:text-orange-600 dark:hover:text-orange-400 transition-colors"
-                      >
-                        {cert.title}
-                      </a>
-                      <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-tight">
-                        {cert.issuer}
-                      </p>
-                      <p className="text-xs text-zinc-500 dark:text-zinc-500 mt-1.5">
-                        {cert.year}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
             {/* Badges Itaú */}
             <div className="mt-6">
               <h2 className="text-xl md:text-2xl font-bold text-zinc-900 dark:text-white mb-3">

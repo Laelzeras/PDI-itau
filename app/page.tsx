@@ -26,10 +26,10 @@ export default function Home() {
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between mb-6 gap-4">
               <div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-zinc-900 dark:text-white mb-2">
-                  Hellen Silva
+                  Lael Carlos
                 </h2>
                 <p className="text-base sm:text-lg text-orange-600 dark:text-orange-400 font-semibold">
-                  Estagiária em Engenharia de Software
+                  Estagiário em Engenharia de Software
                 </p>
               </div>
               <div className="px-4 py-2 bg-orange-100 dark:bg-orange-900/30 rounded-lg">
@@ -68,7 +68,7 @@ export default function Home() {
             <div className="flex items-center justify-between border-t border-zinc-200 dark:border-zinc-800 mt-6">
               <div className="flex items-center gap-4 pt-3">
                 <a
-                  href="https://github.com/hellen-silvaa"
+                  href="https://github.com/Laelzeras"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white transition-colors"
@@ -77,7 +77,7 @@ export default function Home() {
                   <Github className="w-5 h-5 sm:w-6 sm:h-6" />
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/hellen-silvaa/"
+                  href="https://www.linkedin.com/in/lael-carlos-costa-177505270/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white transition-colors"
@@ -86,7 +86,7 @@ export default function Home() {
                   <Linkedin className="w-5 h-5 sm:w-6 sm:h-6" />
                 </a>
               </div>
-              <p className="text-xs text-zinc-600 dark:text-zinc-400">Last update: 01/04/2026</p>
+              <p className="text-xs text-zinc-600 dark:text-zinc-400">Last update: 15/05/2026</p>
             </div>
           </div>
         </div>

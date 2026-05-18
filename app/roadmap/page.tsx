@@ -7,16 +7,23 @@ export default function RoadmapPage() {
     {
       fase: "Fase 1 - Treinamentos e Cursos",
       periodo: "Out - Dez/2025",
-      hardSkills: ["Lógica de programação", "Python", "Git e versionamento", "Scrum", "SQL"],
+      hardSkills:[
+                  "Lógica de programação",
+                      "JavaScript",
+                      "Git e versionamento",
+                      "HTML e CSS",
+                      "Fundamentos de APIs",
+                        
+],  
       softSkills: ["Comunicação clara (escrita e verbal)", "Colaboração e trabalho em equipe", "Empatia com usuário e com o time"],
-      certificacoes: ["Scrum Fundamentals Certified"],
+      
     },
     {
       fase: "Fase 2 - Aplicação Prática",
       periodo: "Jan - Mar/2026",
       hardSkills: ["Python", "AWS", "Engenharia de Dados e Analytics", "Criação de agentes de inteligência artificial (StackSpot AI, Copilot)"],
       softSkills: ["Inteligência emocional", "Tomada de decisão com contexto de negócio", "Gestão de prioridades e tempo", "Capacidade de dar e receber feedback"],
-      certificacoes: ["AWS Certified Cloud Practitioner"],
+  
     },
     {
       fase: "Fase 3 - Nova Jornada de evolução",
@@ -230,69 +237,45 @@ export default function RoadmapPage() {
     },
   ] as const;
 
-  const greenTechs = new Set([
-    "Java",
-    "Programação Orientada a Objetos",
-    "Spring Boot",
-    "Spring Cloud",
-    "Spring Data JPA",
-    "Spring Security",
-    "Spring Actuator",
-    "Spring Cache",
-    "Microsserviços",
-    "Python",
-    "Swagger/OpenAPI",
-    "Spring Web",
-    "Spring Validation",
-    "Lombok",
-    "PostgreSQL",
-    "MongoDB",
-    "DynamoDB",
-    "Banco de Dados NoSQL",
-    "AWS Lambda",
-    "AWS (ECS/EKS, S3, IAM)",
-    "API Gateway",
-    "CI/CD",
-    "Terraform",
-    "Git e Versionamento",
-    "Observabilidade",
-    "Datadog",
-    "OpenTelemetry",
-    "Lógica de Programação",
-    "Scrum",
-    "OKR",
-    "Kanban",
-    "Comunicação Técnica",
-    "Insomnia",
-    "Postman",
-    "CloudFormation",
-    "GitHub Actions",
-    "SAST",
-    "Análise de dependências (SCA)",
-    "Cobertura de Testes",
-    "Code Review",
-    "Secrets Management",
-    "ETL",
-    "Visão Computacional",
-    "NLP",
-    "LLMs",
-    "MCP",
-    "Google ADK",
-    "OpenAI API",
-    "scikit-learn",
-    "TensorFlow",
-    "PyTorch",
-    "Pandas",
-    "NumPy",
-    "Agent Development Kit",
-    "Matplotlib/Seaborn",
-    "LangChain",
-    "Hugging Face",
-    "RAG",
-    "Snowflake",
-    "Model Training & Validation",
-    "Data Visualization",
-  ]);
+const greenTechs = new Set([
+  // Backend e fundamentos
+  "Java",
+  "Programação Orientada a Objetos",
+  "Python",
+  "Spring Boot",
+  "Spring Web",
+  "Lógica de Programação",
+  "Clean Code",
+
+  // APIs e ferramentas
+  "Git e Versionamento",
+  "Insomnia",
+  "Postman",
+  "API Gateway",
+
+  // Cloud e automação
+  "Terraform",
+  "AWS Lambda",
+
+  // Observabilidade
+  "Observabilidade",
+  "Datadog",
+
+  // Banco de dados
+  "PostgreSQL",
+  "MongoDB",
+  "Banco de Dados NoSQL",
+
+  // Metodologias e trabalho em equipe
+  "Kanban",
+  "OKR",
+  "Comunicação Técnica",
+  "Vivência em rituais ágeis",
+
+  // IA e produtividade
+  "LLMs",
+  "OpenAI API",
+]);
 
   return (
     <div className="relative min-h-screen bg-zinc-50 dark:bg-black overflow-hidden">
@@ -356,11 +339,9 @@ export default function RoadmapPage() {
                         </p>
                       </div>
                       <div>
-                        <p className="font-semibold text-zinc-800 dark:text-zinc-100">
-                          Objetivo | Certificação alvo
-                        </p>
+
                         <p className="text-zinc-600 dark:text-zinc-400">
-                          {item.certificacoes.join(" • ")}
+
                         </p>
                       </div>
                     </div>

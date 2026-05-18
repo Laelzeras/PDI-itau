@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PDI - Hellen"
+  title: "PDI - Lael"
 };
 
 export default function RootLayout({

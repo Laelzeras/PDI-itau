@@ -4,17 +4,17 @@ import { Navbar } from "@/components/ui/navbar";
 export default function ObjetivoCarreiraPage() {
   const basePath = [
     {
-      role: "Estagiária",
-      focus: "Engenharia de Software | Backend",
+      role: "Estagiário",
+      focus: "Backend | APIs | Observabilidade | Cloud",
       state: "current",
     },
     {
       role: "Júnior",
-      focus: "Engenharia de Software | Backend",
+      focus: "Java | AWS | Arquitetura de Sistemas",
       state: "next_highlight",
     },
-    { role: "Pleno", focus: "Engenharia de Software | Backend", state: "next" },
-    { role: "Sênior", focus: "Engenharia de Software | Backend", state: "next" },
+    { role: "Pleno", focus: "Microsserviços | CI/CD | Escalabilidade", state: "next" },
+    { role: "Sênior", focus: "Arquitetura | Liderança Técnica | Estratégia", state: "next" },
   ];
 
   return (
@@ -41,13 +41,20 @@ export default function ObjetivoCarreiraPage() {
                 Objetivo de Carreira
               </h3>
               <p className="max-w-3xl rounded-md border-l-4 border-orange-500 bg-orange-50 px-4 py-3 text-sm text-slate-700">
-                Quero evoluir ponto a ponto na trilha de soft skills e hard
-                skills até me tornar sênior. Ainda não sei se quero seguir
-                como especialista ou coordenação, só sei que quero melhorar 1%
-                a cada dia para construir minha carreira aqui no Itaú.
+                Meu objetivo é evoluir continuamente como engenheiro de software,
+                fortalecendo minha base em backend, arquitetura de sistemas,
+                observabilidade e computação em nuvem. Quero construir soluções
+                escaláveis, resilientes e que gerem impacto real para o negócio,
+                enquanto desenvolvo maturidade técnica, visão de produto e
+                capacidade de colaboração dentro das squads do Itaú.
+  
+                Tenho grande interesse em tecnologias como Java, AWS, APIs,
+                Terraform, Datadog e inteligência artificial aplicada à automação
+                de processos. Meu foco é crescer de forma consistente, absorvendo
+                conhecimento com o time e transformando aprendizado em entrega.
               </p>
               <p className="mt-4 text-base md:text-lg text-orange-600 dark:text-orange-400 font-semibold mb-6">
-                ANL ENGENHARIA TI
+                Trilha de Evolução em Engenharia de Software
               </p>
               <div className="space-y-4 md:space-y-5">
                 {basePath.map((item, index) => (
@@ -137,7 +144,7 @@ export default function ObjetivoCarreiraPage() {
                     <circle cx="325" cy="35" r="6" className="fill-orange-500" />
 
                     <text x="228" y="224" className="fill-zinc-700 dark:fill-zinc-200 text-[12px] md:text-[13px] font-medium">
-                      Estagiária (atual)
+                      Estagiário (atual)
                     </text>
                     <text x="228" y="182" className="fill-zinc-600 dark:fill-zinc-300 text-[11px] md:text-[12px]">
                       Júnior (1 ano e meio)
