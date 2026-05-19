@@ -39,7 +39,7 @@ export default function SoftSkillsPage() {
     {
       title: "Colaboração e mentoria",
       description:
-        "Aprender o máximo possível com o Matheus e cada membro da squad, compartilhar aprendizados com o time para fortalecer a evolução e pedir feedbacks de melhorias.",
+        "Aprender o máximo possível com cada membro da squad, compartilhar aprendizados com o time para fortalecer a evolução e pedir feedbacks de melhorias.",
       icon: "🧩",
     },
     {
